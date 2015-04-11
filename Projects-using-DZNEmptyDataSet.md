@@ -5,6 +5,6 @@
 * [Wishlist for Magic](https://itunes.apple.com/us/app/wishlist-for-magic-gathering/id796077921?mt=8) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/962904/5502429/28a49ba6-876a-11e4-94ce-33c0a9c47e4c.png))
 * [Moot](https://itunes.apple.com/us/app/moot-social-debate-platform/id912267008?mt=8) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/590579/4537127/4829d26c-4dd5-11e4-9167-08342ba209ee.png))
 * [Smart Post Mobile](https://itunes.apple.com/us/app/smart-post-mobile/id591683237?mt=8) for iPhone/iPad ([Preview](http://a2.mzstatic.com/us/r30/Purple3/v4/41/d1/a4/41d1a4a3-3b70-110a-d87c-b4146441d08a/screen322x572.jpeg))
-
+* [Kuwait Prayer Times](https://itunes.apple.com/us/app/kuwait-prayer-times/id395107915?mt=8) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/860511/5418392/2f10a58e-825b-11e4-9581-d8dfe41706b4.png))
 
 
