@@ -7,4 +7,5 @@
 * [Smart Post Mobile](https://itunes.apple.com/us/app/smart-post-mobile/id591683237?mt=8) for iPhone/iPad ([Preview](http://a2.mzstatic.com/us/r30/Purple3/v4/41/d1/a4/41d1a4a3-3b70-110a-d87c-b4146441d08a/screen322x572.jpeg))
 * [Kuwait Prayer Times](https://itunes.apple.com/us/app/kuwait-prayer-times/id395107915?mt=8) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/860511/5418392/2f10a58e-825b-11e4-9581-d8dfe41706b4.png))
 * [Telly](https://itunes.apple.com/us/app/telly/id524552885?mt=8) for iPhone/iPad ([Preview](http://imgur.com/7PS2IlE.png))
+* [Guardian Timer](https://itunes.apple.com/us/app/smart-post-mobile/id967536569?mt=8) for iPhone/iPad ([Preview](http://guardiantimer.pyraego.com/img/screenshots/app-5.png))
 
