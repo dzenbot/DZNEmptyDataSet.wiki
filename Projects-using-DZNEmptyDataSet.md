@@ -9,4 +9,5 @@
 * [Kuwait Prayer Times](https://itunes.apple.com/us/app/kuwait-prayer-times/id395107915?mt=8) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/860511/5418392/2f10a58e-825b-11e4-9581-d8dfe41706b4.png))
 * [Telly](https://itunes.apple.com/us/app/telly/id524552885?mt=8) for iPhone/iPad ([Preview](http://imgur.com/7PS2IlE.png))
 * [Guardian Timer](https://itunes.apple.com/us/app/smart-post-mobile/id967536569?mt=8) for iPhone/iPad ([Preview](http://guardiantimer.pyraego.com/img/screenshots/app-5.png))
-* [Picks](https://itunes.apple.com/us/app/picks-find-share-discover/id899161866?mt=8) for iPhone ([Preview](http://i.imgur.com/YmYOPuH.png))
+* [Picks](https://itunes.apple.com/us/app/picks-find-share-discover/id899161866?mt=8) for iPhone ([Preview](http://i.imgur.com/YmYOPuH.png))  
+* [走起](https://itunes.apple.com/us/app/zou-qigo-zui-hao-wan-tong/id980145972?ls=1&mt=8) for iPhone([Preview](http://7tszlo.com1.z0.glb.clouddn.com/8fa6ef38-60f0-11e5-b582-00163e002e64.png))
