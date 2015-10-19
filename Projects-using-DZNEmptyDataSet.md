@@ -11,4 +11,4 @@
 * [Guardian Timer](https://itunes.apple.com/us/app/smart-post-mobile/id967536569?mt=8) for iPhone/iPad ([Preview](http://guardiantimer.pyraego.com/img/screenshots/app-5.png))
 * [Picks](https://itunes.apple.com/us/app/picks-find-share-discover/id899161866?mt=8) for iPhone ([Preview](http://i.imgur.com/YmYOPuH.png))  
 * [走起](https://itunes.apple.com/us/app/zou-qigo-zui-hao-wan-tong/id980145972?ls=1&mt=8) for iPhone ([Preview](http://7tszlo.com1.z0.glb.clouddn.com/8fa6ef38-60f0-11e5-b582-00163e002e64.png))
-* [LineHop](https://itunes.apple.com/us/app/linehop/id960804043) ([Preview](https://cloud.githubusercontent.com/assets/6799989/10567556/e5347da4-75bc-11e5-81c1-03a9425ccfcf.PNG))
+* [LineHop](https://itunes.apple.com/us/app/linehop/id960804043) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/6799989/10567556/e5347da4-75bc-11e5-81c1-03a9425ccfcf.PNG))
