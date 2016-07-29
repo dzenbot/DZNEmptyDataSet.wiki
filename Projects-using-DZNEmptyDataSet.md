@@ -14,3 +14,5 @@
 * [LineHop](https://itunes.apple.com/us/app/linehop/id960804043) for iPhone ([Preview](https://cloud.githubusercontent.com/assets/6799989/10567556/e5347da4-75bc-11e5-81c1-03a9425ccfcf.PNG))
 * [Tasktic](https://geo.itunes.apple.com/us/app/tasktic-manage-your-tasks/id1036139076?mt=8&at=1000l3L9&ct=github) - Manage your tasks, not a task manager ([Preview](https://static1.squarespace.com/static/554236b5e4b0376dfa628791/t/56418087e4b079339615fcb1/1447133319506/Tasktic_+DZNEmptyDataSet.jpg))
 * [Foody](https://itunes.apple.com/app/id1081899534) - Food & Symptom Tracker for iPhone ([Preview](http://madeby.martn.st/foody/assets/img/foody/screens/Foody+DZNEmptyDataSet.png))
+* [Net Deck](https://itunes.apple.com/app/id865963530) - Deckbuilder for Android: Netrunner, iPhone/iPad ([Preview](https://dl.dropboxusercontent.com/u/9176254/netdeck.png))
+* [NRTM](https://itunes.apple.com/app/id695468874) - Tournament Manager for Android: Netrunner, iPhone/iPad ([Preview](https://dl.dropboxusercontent.com/u/9176254/nrtm.png))
