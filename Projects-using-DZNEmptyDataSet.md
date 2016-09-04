@@ -17,3 +17,4 @@
 * [Net Deck](https://itunes.apple.com/app/id865963530) - Deckbuilder for Android: Netrunner, iPhone/iPad ([Preview](https://dl.dropboxusercontent.com/u/9176254/netdeck.png))
 * [NRTM](https://itunes.apple.com/app/id695468874) - Tournament Manager for Android: Netrunner, iPhone/iPad ([Preview](https://dl.dropboxusercontent.com/u/9176254/nrtm.png))
 * [Chimani](https://www.chimani.com/) - Apps for all 59 U.S. National Parks ([Preview](https://drive.google.com/file/d/0B4ui2petOntFWjVtRHRkNEY0b1U/view?usp=sharing))
+* [People Tracker](http://itunes.apple.com/us/app/people-tracker-pro/id539205975) - GPS App location in real-time ([Preview](https://cloud.githubusercontent.com/assets/1849990/18230407/71fcb4ec-729a-11e6-9945-341fa5ae7776.png))
