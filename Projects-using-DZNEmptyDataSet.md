@@ -22,3 +22,5 @@
 * [Wax for iPhone](https://itunes.apple.com/us/app/wax-for-iphone-own-your-record/id988756993) - Own Your Record Collection ([Preview](https://richardmyers.me/public/emptyset.png))
 * [LŌC](https://itunes.apple.com/us/app/loc-location-based-conversations/id957193908?mt=8) - LŌC - Location Based Conversations ([Preview](https://www.dropbox.com/s/46f8n68q6nhtc2z/emptyNearbyDataSet.png?dl=0))
 * [Reading List](https://itunes.apple.com/app/id1217139955?mt=8) - book tracker for iPhone/iPad ([Preview](https://github.com/AndrewBennet/readinglist/raw/master/media/EmptyDataSet.png))
+* [VerseCloud](https://itunes.apple.com/us/app/versecloud/id1092932080?mt=8) - Bible Study tool
+ ([Preview](https://versecloud.org/static/images/ios/versecloud-verse-pad-empty.png))
